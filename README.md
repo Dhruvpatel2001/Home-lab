@@ -18,10 +18,15 @@ Figure 1: Home Lab Environment
 The current environment includes:
 
 🐧 Linux distributions and security-focused environments
+
 🪟 Windows 11
+
 🖥️ A dedicated server environment
+
 🌐 Virtual networking between machines
+
 🔐 Security testing and monitoring environments
+
 
 The purpose of having multiple operating systems is to simulate a small enterprise environment where different machines can communicate with each other and where security controls can be configured, tested, and monitored.
 
@@ -66,33 +71,60 @@ The lab is being developed around the following architecture:
 The architecture will evolve as additional security infrastructure is introduced.
 
 🧰 Technologies & Tools
-Virtualization
+## Virtualization
+
 Proxmox VE
+
 Virtual Machines
+
 Virtual Networks
+
 Containers
-Operating Systems
+
+## Operating Systems
+
 Linux
+
 Ubuntu
+
 Windows 11
-Security-focused Linux distributions
+
+## Security-focused Linux distributions
+
 Networking
+
 TCP/IP
+
 DNS
+
 DHCP
+
 SSH
+
 HTTP/HTTPS
+
 VLANs
+
 Firewalls
-Network segmentation
+
+## Network segmentation
+
 Security
+
 Wireshark
+
 Nmap
+
 Burp Suite
+
 Scapy
+
 SIEM
+
 Log analysis
+
 Threat hunting
+
 Vulnerability assessment
 
 
